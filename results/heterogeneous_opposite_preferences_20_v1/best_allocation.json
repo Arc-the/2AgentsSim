@@ -1,0 +1,13 @@
+{
+  "configuration": "heterogeneous_opposite_preferences_20_v1",
+  "allocation": {
+    "group_1_items_to_a": 10,
+    "group_2_items_to_a": 0
+  },
+  "q_a": 0.9994365863023402,
+  "q_b": 0.9994365863023402,
+  "ef_probability": 0.9988734900396752,
+  "minimum_non_envy": 0.9994365863023402,
+  "expected_non_envious_agents": 1.9988731726046804,
+  "expected_welfare": 16.0
+}

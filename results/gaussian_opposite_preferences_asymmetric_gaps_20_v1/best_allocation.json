@@ -1,0 +1,22 @@
+{
+  "configuration": "gaussian_opposite_preferences_asymmetric_gaps_20_v1",
+  "allocation": {
+    "group_1_items_to_a": 10,
+    "group_2_items_to_a": 0,
+    "items_for_a": 10,
+    "items_for_b": 10
+  },
+  "q_a": 1.0,
+  "q_b": 1.0,
+  "ef_probability": 1.0,
+  "minimum_non_envy": 1.0,
+  "expected_non_envious_agents": 2.0,
+  "expected_welfare": 80.0,
+  "gap_a": 2.0,
+  "gap_b": 2.0,
+  "sigma": 1.0,
+  "a_high_mean": 4.0,
+  "a_low_mean": 0.0,
+  "b_high_mean": 4.0,
+  "b_low_mean": 0.0
+}

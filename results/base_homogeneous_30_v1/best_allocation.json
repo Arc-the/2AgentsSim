@@ -1,0 +1,15 @@
+{
+  "configuration": "base_homogeneous_30_v1",
+  "allocation": {
+    "items_for_a": 16,
+    "items_for_b": 14
+  },
+  "p_a": 0.99,
+  "p_b": 0.01,
+  "q_a": 0.9995566931052778,
+  "q_b": 0.8696073201327844,
+  "ef_probability": 0.8692218172120687,
+  "minimum_non_envy": 0.8696073201327844,
+  "expected_non_envious_agents": 1.8691640132380622,
+  "expected_welfare": 15.98
+}

@@ -1,0 +1,23 @@
+{
+  "configuration": "weighted_bernoulli_lottery_values_20_v1",
+  "allocation": {
+    "group_1_items_to_a": 0,
+    "group_2_items_to_a": 10,
+    "items_for_a": 10,
+    "items_for_b": 10
+  },
+  "q_a": 0.8926258285951169,
+  "q_b": 0.9994365863023404,
+  "ef_probability": 0.8921229109764016,
+  "minimum_non_envy": 0.8926258285951169,
+  "expected_non_envious_agents": 1.8920624148974574,
+  "expected_welfare": 28.0,
+  "group_2_value_a": 10.0,
+  "group_2_value_b": 1.0,
+  "group_1_p_a": 0.8,
+  "group_1_p_b": 0.8,
+  "group_1_value_a": 1.0,
+  "group_1_value_b": 1.0,
+  "group_2_p_a": 0.2,
+  "group_2_p_b": 0.2
+}

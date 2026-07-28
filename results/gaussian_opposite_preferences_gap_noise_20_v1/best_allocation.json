@@ -1,0 +1,19 @@
+{
+  "configuration": "gaussian_opposite_preferences_gap_noise_20_v1",
+  "allocation": {
+    "group_1_items_to_a": 10,
+    "group_2_items_to_a": 0,
+    "items_for_a": 10,
+    "items_for_b": 10
+  },
+  "q_a": 1.0,
+  "q_b": 1.0,
+  "ef_probability": 1.0,
+  "minimum_non_envy": 1.0,
+  "expected_non_envious_agents": 2.0,
+  "expected_welfare": 80.0,
+  "preference_gap": 2.0,
+  "sigma": 0.1,
+  "high_mean": 4.0,
+  "low_mean": 0.0
+}

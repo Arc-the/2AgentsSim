@@ -1,0 +1,17 @@
+{
+  "configuration": "gaussian_homogeneous_signed_mean_30_v1",
+  "allocation": {
+    "items_for_a": 30,
+    "items_for_b": 0
+  },
+  "mu_a": 2.0,
+  "mu_b": -2.0,
+  "sigma_a": 1.0,
+  "sigma_b": 1.0,
+  "q_a": 1.0,
+  "q_b": 1.0,
+  "ef_probability": 1.0,
+  "minimum_non_envy": 1.0,
+  "expected_non_envious_agents": 2.0,
+  "expected_welfare": 60.0
+}

@@ -1,0 +1,9 @@
+{
+  "description": "30 identical items per agent model",
+  "model": "homogeneous",
+  "total_items": 30,
+  "p_min": 0.01,
+  "p_max": 0.99,
+  "grid_size": 51,
+  "name": "base_homogeneous_30_v1"
+}

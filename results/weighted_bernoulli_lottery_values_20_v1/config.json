@@ -1,0 +1,35 @@
+{
+  "description": "Stable goods plus risky lottery goods, sweeping each agent's lottery payoff",
+  "model": "weighted_bernoulli_grouped",
+  "total_items": 20,
+  "group_counts": [
+    10,
+    10
+  ],
+  "groups": [
+    {
+      "p_a": 0.8,
+      "p_b": 0.8,
+      "value_a": 1.0,
+      "value_b": 1.0
+    },
+    {
+      "p_a": 0.2,
+      "p_b": 0.2,
+      "value_a": 4.0,
+      "value_b": 4.0
+    }
+  ],
+  "sweep_x": {
+    "parameter": "group_2_value_a",
+    "min": 1.0,
+    "max": 10.0
+  },
+  "sweep_y": {
+    "parameter": "group_2_value_b",
+    "min": 1.0,
+    "max": 10.0
+  },
+  "grid_size": 51,
+  "name": "weighted_bernoulli_lottery_values_20_v1"
+}

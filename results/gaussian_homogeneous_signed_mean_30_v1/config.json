@@ -1,0 +1,21 @@
+{
+  "description": "30 iid Gaussian items per agent, sweeping means across goods and chores",
+  "model": "gaussian_homogeneous",
+  "total_items": 30,
+  "grid_size": 51,
+  "sweep_x": {
+    "parameter": "mu_a",
+    "min": -2.0,
+    "max": 2.0
+  },
+  "sweep_y": {
+    "parameter": "mu_b",
+    "min": -2.0,
+    "max": 2.0
+  },
+  "mu_a": 0.0,
+  "mu_b": 0.0,
+  "sigma_a": 1.0,
+  "sigma_b": 1.0,
+  "name": "gaussian_homogeneous_signed_mean_30_v1"
+}

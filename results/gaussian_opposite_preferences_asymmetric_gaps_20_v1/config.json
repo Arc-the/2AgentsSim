@@ -1,0 +1,18 @@
+{
+  "description": "Two Gaussian item groups with opposite preferences, sweeping A and B preference gaps",
+  "model": "gaussian_grouped",
+  "structure": "opposite_preferences_asymmetric",
+  "total_items": 20,
+  "group_counts": [
+    10,
+    10
+  ],
+  "base_mean": 2.0,
+  "gap_a_min": 0.0,
+  "gap_a_max": 2.0,
+  "gap_b_min": 0.0,
+  "gap_b_max": 2.0,
+  "sigma": 1.0,
+  "grid_size": 51,
+  "name": "gaussian_opposite_preferences_asymmetric_gaps_20_v1"
+}

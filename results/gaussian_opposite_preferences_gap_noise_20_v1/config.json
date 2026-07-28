@@ -1,0 +1,17 @@
+{
+  "description": "Two Gaussian item groups with opposite preferences, sweeping gap and noise",
+  "model": "gaussian_grouped",
+  "structure": "opposite_preferences",
+  "total_items": 20,
+  "group_counts": [
+    10,
+    10
+  ],
+  "base_mean": 2.0,
+  "gap_min": 0.0,
+  "gap_max": 2.0,
+  "sigma_min": 0.1,
+  "sigma_max": 2.0,
+  "grid_size": 51,
+  "name": "gaussian_opposite_preferences_gap_noise_20_v1"
+}
